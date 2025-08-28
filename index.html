@@ -1,0 +1,62 @@
+
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Справочник ипотечных программ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Поиск условий ипотеки</h1>
+
+        <div class="filters">
+            <div class="filter-group">
+                <label for="bank-select">Выберите банк:</label>
+                <select id="bank-select">
+                    <option value="">-- Все банки --</option>
+                    <!-- Опции подгрузятся из JS -->
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="category-select">Выберите категорию:</label>
+                <select id="category-select">
+                    <option value="">-- Все категории --</option>
+                    <!-- Опции подгрузятся из JS -->
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="parameter-select">Выберите параметр:</label>
+                <select id="parameter-select">
+                    <option value="">-- Все параметры --</option>
+                    <!-- Опции подгрузятся из JS -->
+                </select>
+            </div>
+
+            <button id="search-btn">Найти</button>
+        </div>
+
+        <div class="results">
+            <h2>РЕЗУЛЬТАТ ПОИСКА:</h2>
+            <table id="results-table">
+                <thead>
+                    <tr>
+                        <th>Банк</th>
+                        <th>Категория</th>
+                        <th>Параметр</th>
+                        <th>Значение</th>
+                        <th>Примечание</th>
+                        <th>Условия</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Результаты появятся здесь -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
